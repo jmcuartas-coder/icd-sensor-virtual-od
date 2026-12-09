@@ -7,7 +7,7 @@
 - **Profesor:** Julián David Echeverry Correa
 - **Fecha:** diciembre de 2026
 
-- **Video de presentación (5 min):** [ENLACE DEL VIDEO DE YOUTUBE]
+- **Video de presentación:** https://youtu.be/i8ctGpi39C4
 
 ---
 
